@@ -1,0 +1,77 @@
+.layout {
+  display: grid;
+  gap: 1rem;
+  width: min(980px, 92vw);
+  margin: 2rem auto;
+}
+
+.eyebrow {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #14532d;
+  margin: 0;
+}
+
+.intro {
+  max-width: 70ch;
+}
+
+.card {
+  background: #ffffffd9;
+  border: 1px solid #c8d3bf;
+  border-radius: 14px;
+  padding: 1.1rem;
+  box-shadow: 0 12px 28px rgba(27, 39, 22, 0.08);
+}
+
+.compact ul {
+  margin: 0;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+textarea,
+input {
+  width: 100%;
+  border: 1px solid #9aa98f;
+  border-radius: 10px;
+  padding: 0.7rem;
+  font: inherit;
+  box-sizing: border-box;
+  background: #f5faef;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #14532d, #3f6212);
+  color: #fff;
+  padding: 0.75rem 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.preview-grid {
+  margin-top: 0.85rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0.8rem;
+}
+
+.preview-grid > div {
+  background: #f9fdf5;
+  border: 1px solid #dde7d2;
+  border-radius: 8px;
+  padding: 0.75rem;
+  min-height: 92px;
+}
+
+.status,
+.url-result {
+  margin-top: 0.65rem;
+}

@@ -1,0 +1,63 @@
+:root {
+  --ink: #122016;
+  --muted: #2f4635;
+  --bg1: #f8fcf4;
+  --bg2: #e6f5db;
+  --paper: #ffffff;
+  --ring: #95b07f;
+  font-family: 'Segoe UI Variable', 'Aptos', 'Trebuchet MS', sans-serif;
+  line-height: 1.45;
+  font-weight: 400;
+  color: var(--ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 90% 5%, rgba(140, 196, 108, 0.18), transparent 30%),
+    radial-gradient(circle at 10% 40%, rgba(106, 169, 120, 0.15), transparent 32%),
+    linear-gradient(180deg, var(--bg1), var(--bg2));
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--ink);
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+h3 {
+  font-size: 1rem;
+}
+
+p,
+li {
+  color: var(--muted);
+}
+
+a {
+  color: #0f5b2f;
+}
